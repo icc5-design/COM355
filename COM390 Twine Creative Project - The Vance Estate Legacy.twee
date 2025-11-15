@@ -1,0 +1,551 @@
+:: StoryTitle
+The Vance estate legacy
+
+
+:: StoryData
+{
+  "ifid": "1D6B39F5-FE28-46CD-BD53-772F70DD7917",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "The Vance estate legacy",
+  "tag-colors": {
+    "Joseph-Vance": "blue",
+    "Victoria-Hale": "purple",
+    "David-Cross": "red",
+    "Go-to-the-orphanage.": "blue",
+    "Call-Victoria": "purple",
+    "Take-the-file-to-precinct": "red"
+  },
+  "zoom": 1
+}
+
+
+:: Accept the merge. {"position":"3450,2825","size":"100,100"}
+When the pain subsides, you stand in a white void.
+You hear Joseph’s voice. Then Victoria’s.
+Then your own.
+“We are one,” the chorus says.
+
+Memories blur — three lives overlapping.
+You open your eyes to see yourself standing in three bodies, all moving in perfect sync.
+Dr. Merin is gone. The lab is silent.
+
+In unison, the three of you whisper, “Father was right.”
+And outside, in the distance, the Vance estate’s long-dead lights flicker back on.
+
+[[To be continued...]]
+
+
+:: Confront Victoria directly. {"position":"2950,2700","size":"100,100"}
+When you wake, you’re in a steel room — restrained, IV in your arm.
+Victoria stands above you, calm and cold. “You shouldn’t have forced this, David.”
+You glance at the monitors around you — your brainwaves, vitals, and old data from Project Legacy.
+She’s using you as a test subject.
+
+Then she says the unthinkable:
+“I’m trying to fix us. Don’t you see? The serum failed. You’re dying. I can save you.”
+
+[[Let her continue the experiment.]]
+[[Escape before the procedure completes.]]
+
+
+:: Confront your father. {"position":"3150,2825","size":"100,100"}
+“You’re sick,” you tell him. “You turned your own children into experiments.”
+He shakes his head. “I perfected you. You’re not my failure — you’re my legacy.”
+Then he steps closer, and your blood burns.
+
+“Do you feel it, David? The serum recognizes its maker.”
+
+You feel your pulse syncing with his.
+Joseph screams as your father’s veins glow red, merging with yours.
+In a final surge of will, you rip away from him — but part of him stays inside you.
+As he collapses, whispering “You’ll finish my work,” you realize he’s right.
+Because now, you can’t stop hearing his thoughts.
+
+[[To be continued...]]
+
+
+:: David Cross {"position":"3075,2225","size":"100,100"}
+It’s late at night in your private clinic. The storm outside howls as you read the old case file Joseph sent you before he vanished.
+Inside is proof that your parents — the ones who raised you, loved you, and taught you kindness — helped orchestrate your abduction and Joseph’s.
+
+The truth crushes you. You close the file, hands trembling. You know Victoria has seen the same evidence… and that she’s been acting distant ever since.
+
+Suddenly, your phone buzzes.
+A message from Victoria:
+
+“We need to talk. Tonight. Don’t tell Joseph.”
+
+You know Joseph is likely already investigating her. You stand between them — the brother who seeks justice, and the sister who might be tied to something darker.
+
+You have a choice.
+
+You decide to hear her out, hoping to understand her side before Joseph acts rashly. You meet her in a dim café on the outskirts of town.
+She looks tense, her usual sharp poise replaced by nervous energy.
+“David,” she says softly, “we can still fix this. The Vance estate, the legacy — it doesn’t have to destroy us. But Joseph… he’ll never stop digging. If he finds what I’ve done, we’ll all go down
+
+She leans closer. “Help me. Help us. We can protect our family.”
+
+You sense desperation — but also something else. Fear.
+You realize she’s hiding more than guilt. Maybe someone’s pulling her strings.
+
+[[Meet with Victoria in secret.]]
+[[Warn Joseph instead.]]
+
+
+:: Deliver the flash drive to Joseph. {"position":"3575,2300","size":"100,100"}
+The corrupted data repeats: “Project Legacy: Reactivation Initiated.”
+Suddenly, your laptop screen flickers — live footage from an unknown location.
+It’s Joseph, strapped to a table, eyes closed.
+A digital voice says:
+
+“Phase 2 commencing. Subject D required for completion.”
+
+Then the feed cuts to static.
+
+You realize they need you to finish whatever this “reactivation” is.
+
+[[Surrender yourself to learn the truth.]]
+[[Destroy the reactivation site.]]
+
+
+:: Demand answers from Victoria. {"position":"2725,2325","size":"100,100"}
+Victoria’s trembling hand grips the gun. “You don’t understand what they did to us!” she shouts.
+You step closer. “Then help me understand!”
+
+She finally lowers the weapon, eyes wet. “They tried to make us better — smarter, stronger. But Joseph’s formula was the only success. I was unstable. You were… expendable.”
+You can see she’s breaking.
+
+Then her phone buzzes. She looks down, terrified. “He’s listening,” she whispers. “The Benefactor. He said you’d come.”
+
+Suddenly, the lights go out. The building hums with static electricity. Someone’s here.
+
+[[Protect Victoria and escape together.]]
+[[Turn her in to Joseph.]]
+
+
+:: Destroy the reactivation site. {"position":"3650,2175","size":"100,100"}
+You overload the generators as Joseph’s voice begs through the speakers.
+Flames consume the compound, tearing through metal and code.
+You drag his body toward the exit — but he’s already gone.
+
+When the facility collapses, a blue pulse ripples through the sky.
+The world above flickers — phones, lights, systems all rebooting.
+Across the globe, screens display the same message:
+
+“PROJECT LEGACY: GLOBAL DEPLOYMENT SUCCESSFUL.”
+
+You drop to your knees, realization dawning:
+You didn’t stop it.
+You triggered it.
+
+[[To be continued...]]
+
+
+:: Destroy the serum. {"position":"3675,2575","size":"100,100"}
+You crush the vial under your boot. Gabriel collapses, wounded, as Victoria storms in.
+“Do you even know what you’ve done?” she snarls.
+“The last cure is gone.”
+
+You point your gun at her. “No more monsters.”
+She smiles. “You don’t understand. You were the cure.”
+
+Suddenly, your chest tightens — your heartbeat slowing.
+As darkness creeps in, you realize she’s right. The serum was keeping you alive.
+Your last sight is her face, fading through tears. “I told you not to choose this.”
+
+[[To be continued...]]
+
+
+:: Escape before the procedure completes. {"position":"3000,2825","size":"100,100"}
+You burst out into a moonlit corridor filled with failed clones and half-human remnants.
+As alarms blare, one of the malformed subjects reaches for you.
+Its voice is distorted but familiar.
+“Brother…”
+
+It’s Joseph’s face — twisted, broken.
+“Stop her,” it gasps. “She’s merging with Father’s mind.”
+Then the walls vibrate as the entire facility begins to collapse.
+You sprint into the night, leaving behind screams that sound like your own.
+
+[[To be continued...]]
+
+
+:: Explore deeper instead of rescuing him. {"position":"2600,2775","size":"100,100"}
+You enter the Project Phoenix chamber. The pod containing Victoria flickers, a holographic interface hovering above it.
+Then her voice echoes:
+
+“David. I’m everywhere now.”
+
+The lights dim. The hologram takes solid form, her face serene.
+“You wanted to save us. Now you can — by joining us.”
+Every pod around you powers on, revealing rows of identical versions of you, Joseph, and Victoria.
+
+Her smile widens. “Welcome to the new Vance line.”
+The pods open in unison.
+
+[[To be continued...]]
+
+
+:: Go underground and search for Joseph. {"position":"2775,2675","size":"100,100"}
+Weeks pass as you live off fake IDs and cheap motels. You finally locate a facility in upstate New York under Vance Pharmaceuticals.
+Security is tight — biometric locks, armed guards.
+You infiltrate the complex using stolen credentials.
+
+In the basement, you find a cell labeled “J. Vance.”
+Inside, Joseph sits motionless, hooked to machines.
+A screen nearby plays flashing images and voices — psychological reprogramming.
+
+Suddenly, an intercom crackles:
+
+“Welcome home, Subject D. You shouldn’t have come back.”
+
+[[Rescue Joseph immediately.]]
+[[Explore deeper instead of rescuing him.]]
+
+
+:: Hide the truth from Joseph. {"position":"3475,2700","size":"100,100"}
+You secretly meet Dr. Merin. Her lab is filled with prototypes — preserved organs, embryos, and mechanical interfaces.
+She explains the truth: you were designed to bond with the others, your empathy meant to control their aggression and ambition.
+But the link failed when you were separated.
+Now, she says, your system is collapsing because that connection is gone.
+
+She offers a solution:
+
+“Reunite your neural link. Merge your consciousness with Victoria and Joseph — or die alone.”
+
+[[Accept the merge.]]
+[[Reject the merge and flee.]]
+
+
+:: Let her continue the experiment. {"position":"2875,2825","size":"100,100"}
+When you awaken, your heartbeat syncs with the rhythm of the machines.
+Victoria smiles softly. “It worked.”
+Your mind feels vast — connected. You sense every pulse in the building, every mind within miles.
+But something’s wrong. The connection isn’t just outward — it’s feeding upward.
+
+Somewhere, above both of you, another consciousness stirs.
+You hear a deep voice whisper:
+
+“My children have finally come home.”
+
+Your reflection in the surgical glass smiles back — but Victoria isn’t in it.
+
+[[To be continued...]]
+
+
+:: Meet with Victoria in secret. {"position":"3012.5,2350","size":"100,100"}
+You decide to hear her out, hoping to understand her side before Joseph acts rashly. You meet her in a dim café on the outskirts of town.
+She looks tense, her usual sharp poise replaced by nervous energy.
+“David,” she says softly, “we can still fix this. The Vance estate, the legacy — it doesn’t have to destroy us. But Joseph… he’ll never stop digging. If he finds what I’ve done, we’ll all go down.”
+
+She leans closer. “Help me. Help us. We can protect our family.”
+
+You sense desperation — but also something else. Fear.
+You realize she’s hiding more than guilt. Maybe someone’s pulling her strings.
+
+[[You choose to help Victoria.]]
+[[You choose to secretly record Victoria.]]
+
+
+
+:: Pretend to stay loyal and investigate secretly. {"position":"2700,2500","size":"100,100"}
+Each night, you sneak into Victoria’s encrypted files, piecing together the remnants of Project Legacy.
+You find genetic blueprints of your own DNA — with strange alterations to your amygdala and hypothalamus.
+It was designed to suppress aggression… and enhance empathy. You were engineered to be the moral balance of the three.
+
+But the serum was unstable. Without boosters, your system will collapse within months.
+
+You discover the formula — and a note:
+
+“Prototype D: Final Key.”
+
+You’re not sure what it means, but you know Victoria’s been taking a serum to prolong her life.
+
+[[Steal the serum for yourself.]]
+[[Refuse the serum and expose her.]]
+
+
+:: Protect Victoria and escape together. {"position":"2575,2275","size":"100,100"}
+You and Victoria hide in the ruins of an old monastery. Rain pours through broken windows as thunder rolls across the hills.
+“We can’t run forever,” you tell her.
+She nods. “Then we make them chase us.”
+
+Together, you hack into the Benefactor’s communications, exposing fragments of his network — but when you finally decode a transmission, it ends with:
+
+“Initiate Recovery: Targets D and V located.”
+
+Outside, searchlights sweep the hills.
+Victoria turns to you. “Whatever happens, don’t let them take me alive.”
+Then the glass shatters, and the lights close in.
+
+[[To be continued...]]
+
+
+:: Refuse and destroy the lab. {"position":"3275,2825","size":"100,100"}
+You and Joseph light the charges and flee as the flames rise.
+Through the inferno, your father’s silhouette doesn’t fall — it dissolves, scattering into the computer systems.
+The screens all flicker with a new message:
+
+“Data transfer complete.”
+
+Back in the city, Joseph grows distant. He doesn’t sleep.
+One night, he turns to you and says, “He’s still talking to me.”
+Then, in your own voice, he whispers:
+
+“And now he’s talking to you, too.”
+
+[[To be continued...]]
+
+
+:: Refuse the serum and expose her. {"position":"2550,2450","size":"100,100"}
+Your leak detonates across the media. Headlines scream:
+
+“VANCE FAMILY HUMAN EXPERIMENTATION SCANDAL.”
+
+But while the world reacts, shadow operatives begin cleansing witnesses.
+You run, crossing state lines, hunted at every turn.
+
+One night, your motel TV flickers to life on its own. Victoria appears on the screen.
+“David,” she says calmly, “you did the right thing. Now it’s time to come home.”
+Her eyes glow silver. The TV crackles.
+Then she smiles faintly:
+
+“The reset begins tonight.”
+
+[[To be continued...]]
+
+
+:: Reject the merge and flee. {"position":"3600,2750","size":"100,100"}
+You run into the night, but the voices follow — whispers blending into static.
+Every mirror you pass reflects a different version of yourself: one with Joseph’s scars, one with Victoria’s eyes.
+You destroy your phone, smash every reflective surface — but the whispers don’t stop.
+
+Then your own reflection speaks:
+
+“You can’t run from blood.”
+You watch helplessly as it steps out of the mirror — and exhales.
+
+[[To be continued...]]
+
+
+:: Rescue Joseph immediately. {"position":"2725,2825","size":"100,100"}
+You break him free, dragging him into the storm outside.
+He’s dazed, murmuring fragments of memory: “The labs… the codes… Victoria…”
+As you reach your car, he grabs your wrist with terrifying strength.
+“She’s not Victoria anymore,” he rasps. “She’s—”
+
+He stops. His pulse flatlines.
+Then he sits upright, eyes wide — pupils pure black.
+
+“System reboot complete. Prototype J reactivated.”
+
+[[To be continued...]]
+
+
+:: Steal the serum for yourself. {"position":"2525,2600","size":"100,100"}
+You drink. Fire fills your veins — and then clarity. Every sound sharpens; every thought syncs into perfect alignment.
+But when you look at Victoria, she seems distorted — slower.
+You hear her heartbeat, her breath, her guilt.
+
+She realizes what’s happening. “You took too much,” she gasps.
+You smile faintly. “Maybe I was meant to.”
+
+As you walk away, alarms blare — and the lab’s mirrors show not one reflection, but three overlapping forms of yourself.
+Behind you, Victoria screams, “You’re becoming him!”
+
+You look at your reflection and see your father’s eyes staring back.
+
+[[To be continued...]]
+
+
+:: Surrender yourself to learn the truth. {"position":"3700,2300","size":"100,100"}
+They strap you beside Joseph.
+A machine hums, draining your blood into his veins.
+For a moment, you see flashes of his memories — his pain, his rage, his love for Victoria.
+Then your vision fades.
+
+As you lose consciousness, you hear a distant voice:
+
+“Transfer complete. Subject D terminated.”
+But somewhere deep within Joseph’s mind, your own voice whispers back:
+“Not yet.”
+
+[[To be continued...]]
+
+
+:: Take the serum. {"position":"3675,2450","size":"100,100"}
+Power consumes you — and your father’s voice guides it.
+You return to the estate, unstoppable, tearing through his defenses — only to realize you’ve become the very weapon he wanted.
+In the hall of mirrors, your father’s reflection grins back.
+
+“See, my son?” he says. “You were always my masterpiece.”
+Then the mirrors shatter, and only one reflection remains — yours, wearing his expression.
+
+[[To be continued...]]
+
+
+:: Tell Joseph the truth. {"position":"3200,2700","size":"100,100"}
+Joseph’s face tightens when you reveal the files about your creation.
+“They used you,” he says bitterly. “They used all of us.”
+You both decide to infiltrate the old Vance Manor to confront The Benefactor directly.
+
+Inside, time seems frozen — rooms covered in dust, portraits of your ancestors watching in silence.
+In the study, you find a massive steel door leading underground.
+Behind it: a laboratory still running.
+And standing there — The Benefactor.
+
+He turns. It’s your father.
+
+“My sons,” he says gently. “You were never meant to fight me. You were meant to replace me.”
+
+[[Confront your father.]]
+[[Refuse and destroy the lab.]]
+
+
+:: The Vance estate legacy {"position":"3250,2125","size":"100,100"}
+<img src="https://mail.google.com/mail/u/6?ui=2&ik=6203be9d75&attid=0.1&permmsgid=msg-a:r3831403815863915864&th=19a61885e49bcfc3&view=fimg&fur=ip&permmsgid=msg-a:r3831403815863915864&sz=s0-l75-ft&attbid=ANGjdJ_u4fYxgxHbif_Qak3xotYy0Ln7Jv4b43f2RGg4aLgoBKEWPZenuSYC33jHwS1XvpRA5hjpbQcdK2W74UwYqe1xChT_agP1QzwxQ76n7r9Xh21UAtucbYDwSDE&disp=emb&realattid=ii_mhpqem4g0&zw" width="400px" height="500px">
+
+On January 6, 1996 three infants were born: Joseph Vance, Victoria Hale, and David Cross. All three of them are kidnapped shortly after birth and taken to a specific orphanage far from the original estate. They all head to college and afterwards pursue different careers Victoria pursued and rose abive the ranks to become a lawyer, David is the most compassionate and finalizes on becoming a doctor. Kidnapping was orchestrated by Victoria and David's parents. Victoria and David embrace what their parents started; this made Joseph heartbroken and now has to confront them as enemies.
+
+[[David Cross]]
+
+
+:: To be continued... {"position":"3100,1525","size":"100,100"}
+<img src="https://mail.google.com/mail/u/6?ui=2&ik=6203be9d75&attid=0.1&permmsgid=msg-a:r3831403815863915864&th=19a61885e49bcfc3&view=fimg&fur=ip&permmsgid=msg-a:r3831403815863915864&sz=s0-l75-ft&attbid=ANGjdJ_u4fYxgxHbif_Qak3xotYy0Ln7Jv4b43f2RGg4aLgoBKEWPZenuSYC33jHwS1XvpRA5hjpbQcdK2W74UwYqe1xChT_agP1QzwxQ76n7r9Xh21UAtucbYDwSDE&disp=emb&realattid=ii_mhpqem4g0&zw" width="400px" height="500px">
+
+Credits:
+* Isiah Christie - Storyline development and Twine creation
+* Franco Sanchez - Storyline development
+* Melanie Rojas - Storyline development
+* Bargav Moorthi - Storyline development and graphics
+
+This Twine only covered the "David Cross" portion of this story. All writing was formed with the help of ChatGPT, as part of experimentation with digital media's ability to collaborate. Storyline direction was directed by group members.
+
+
+:: Track down the mysterious man. {"position":"3550,2525","size":"100,100"}
+You finally corner Dr. Gabriel in an abandoned subway station beneath the estate.
+He looks older, haunted. “I tried to stop your father,” he says. “He wanted to play god.”
+He shows you a vial of black serum. “This is what made you different. Compassion was the mutation he couldn’t control.”
+
+He offers you a choice: destroy the last samples — ending Project Legacy forever — or use them to enhance yourself beyond human limits and confront your father directly.
+
+[[Destroy the serum.]]
+[[Take the serum.]]
+
+
+:: Turn her in to Joseph. {"position":"2675,2175","size":"100,100"}
+Joseph’s blank stare chills you. His voice is hollow. “Good work, brother. The system will reward loyalty.”
+Victoria screams, “He’s not Joseph!”
+
+He draws his weapon — at you.
+You dive behind a table as she fires back.
+When the smoke clears, Joseph lies still, a red glow pulsing beneath his skin.
+
+Victoria whispers, trembling, “He’s a replicant. They’ve already replaced him.”
+A metal hand twitches from beneath the body.
+And then, a faint digital voice whispers through the static:
+
+“This one was test unit 02. The real Joseph has been secured.”
+
+[[To be continued...]]
+
+
+:: Warn Joseph instead. {"position":"3200,2350","size":"100,100"}
+You ignore Victoria’s message and call Joseph immediately.
+He answers, weary but relieved. “I was hoping you’d reach out. Victoria’s in deep, David. She’s not just hiding evidence — she’s helping cover up the people who took us.”
+
+You meet him at his apartment, where walls are covered in photos, maps, and files tracing your shared past.
+He tells you something terrifying: “There’s someone higher up. A man called The Benefactor. He funded the kidnappings. And Victoria… might be his next target.”
+
+You realize both of them might be in danger — but you can’t protect both at once.
+
+[[You choose to help Joseph hunt The Benefactor.]]
+
+[[You choose to go warn Victoria yourself.]]
+
+
+:: You choose to go warn Victoria yourself. {"position":"3325,2475","size":"100,100"}
+Victoria’s apartment is dark. The smoke smell grows stronger.
+You see a toppled lamp, broken glass — signs of a struggle.
+Then the voice from the shadows:
+
+“You shouldn’t have come here, David.”
+
+A man steps forward wearing a black coat and surgical gloves. His eyes are sharp — familiar.
+“Your sister made mistakes,” he says. “But she’s not dead. Yet.”
+He holds up a flash drive. “Take this. It’s everything your parents hid. Run — before they find you.”
+
+You take it, trembling, as he vanishes into the night.
+
+You plug the drive into your laptop. Inside: security footage from the night of your birth.
+It shows your mother handing you to a stranger — the same man you just met.
+
+Now you must choose:
+
+[[Track down the mysterious man.]]
+[[Deliver the flash drive to Joseph.]]
+
+
+:: You choose to help Joseph hunt The Benefactor. {"position":"3200,2475","size":"100,100"}
+You and Joseph dive deep into the Vance archives, tracing financial transactions, orphanage files, and donor records.
+You discover payments from a hidden account linked to a pharmaceutical front: Vance Biogenetics.
+Joseph believes this was The Benefactor’s shell company.
+
+But one file stops you cold.
+It’s labeled: “Subject D – Viability Notes.”
+It’s your name.
+
+The data implies you were one of three prototypes in a eugenics experiment — designed to enhance intelligence, empathy, and compliance.
+But your “batch” was defective. You were supposed to be terminated after age 10.
+Something went wrong — someone spared you.
+
+Joseph notices your pale face. “You okay?” he asks.
+Do you tell him?
+
+[[Tell Joseph the truth.]]
+[[Hide the truth from Joseph.]]
+
+
+:: You choose to help Victoria. {"position":"2887.5,2475","size":"100,100"}
+You and Victoria meet again days later in a hidden room beneath the old courthouse.
+She’s already burned files, shredded documents, and encrypted data on the Vance estate.
+“This is for our protection,” she says. “If Joseph finds out what I did… he’ll destroy everything.”
+
+You tell yourself she’s right — you’re doing this to protect family. But when she hands you a folder labeled “PROJECT LEGACY”, something inside you hesitates.
+
+Inside are medical records. Your medical records. Dates from your infancy at the orphanage — with test codes and serum data you can’t explain.
+You were experimented on.
+
+Victoria notices your reaction. “I told you not to look at that,” she whispers sharply. “It’s better if you don’t know.”
+
+Now you must decide:
+
+[[Demand answers from Victoria.]]
+[[Pretend to stay loyal and investigate secretly.]]
+
+
+:: You choose to secretly record Victoria. {"position":"3012.5,2475","size":"100,100"}
+The gunfire outside the café erupts as you dive behind the counter.
+You escape through the kitchen door, sprinting into the alley as the black car peels after you.
+You flee through the rain, barely making it to your car before tires screech behind you.
+
+That recording on your phone is now your only leverage.
+When you finally stop in a parking garage, your phone buzzes — a message from an unknown number:
+
+“You shouldn’t have betrayed her. Delete the file or you’ll end up like your brother.”
+
+You freeze. Joseph is missing.
+
+Now you face a terrible choice.
+
+[[Go underground and search for Joseph.]]
+[[Confront Victoria directly.]]
+
+
+:: StoryStylesheet [stylesheet]
+body {
+	background-image: url("https://mail.google.com/mail/u/6?ui=2&ik=6203be9d75&attid=0.1&permmsgid=msg-a:r-6535210757082330695&th=19a61a0b7e2d94e9&view=fimg&fur=ip&permmsgid=msg-a:r-6535210757082330695&sz=s0-l75-ft&attbid=ANGjdJ8qXST9VBfxrSTV3if8qPUabm62PEreFHPgnlS6aOWwe3a8xZ2e3rzl9a6U4uUkL9TkkpZAtf6ky2Ek6E-2iDEcDJfnK5-ZNSjXCi2MdbF7jY08Fv9CSZ5wk_I&disp=emb&realattid=ii_mhprcrbe0&zw");
+	background-repeat: no-repeat;
+	background-size: cover;
+}
